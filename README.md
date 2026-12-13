@@ -32,6 +32,9 @@ cells, short/long rows, blank records, empty file, and unterminated quotation.
 Row numbers in width errors count logical records, not physical lines.
 See [the tutorial](TUTORIAL.md) for adaptation.
 
+Worked example: [why CSV-to-dictionary conversion can hide malformed rows](DICT-MAPPING.md),
+with executable examples of duplicate headers, extra fields and missing values.
+
 These choices are **application policy**, not universal CSV validity rules.
 Strict csv parsing does not validate a schema or all RFC grammar. Spaces are
 not stripped; case and Unicode normalization are not applied. A whitespace-only
