@@ -1,0 +1,196 @@
+[
+  {
+    "name": "quoted-comma",
+    "raw": "item,note\r\ncedar,\"small, green\"\r\n",
+    "rows": [
+      [
+        "item",
+        "note"
+      ],
+      [
+        "cedar",
+        "small, green"
+      ]
+    ],
+    "error": null,
+    "delimiter": ",",
+    "encoding": "utf-8"
+  },
+  {
+    "name": "escaped-quote",
+    "raw": "item,note\ncedar,\"called \"\"sprout\"\"\"\n",
+    "rows": [
+      [
+        "item",
+        "note"
+      ],
+      [
+        "cedar",
+        "called \"sprout\""
+      ]
+    ],
+    "error": null,
+    "delimiter": ",",
+    "encoding": "utf-8"
+  },
+  {
+    "name": "embedded-crlf",
+    "raw": "item,note\r\ncedar,\"top\r\nbottom\"\r\n",
+    "rows": [
+      [
+        "item",
+        "note"
+      ],
+      [
+        "cedar",
+        "top\r\nbottom"
+      ]
+    ],
+    "error": null,
+    "delimiter": ",",
+    "encoding": "utf-8"
+  },
+  {
+    "name": "bom-unicode",
+    "raw": "﻿item,note\ncedar,café 🌿\n",
+    "rows": [
+      [
+        "item",
+        "note"
+      ],
+      [
+        "cedar",
+        "café 🌿"
+      ]
+    ],
+    "error": null,
+    "delimiter": ",",
+    "encoding": "utf-8-sig"
+  },
+  {
+    "name": "no-final-newline",
+    "raw": "item,count\ncedar,007",
+    "rows": [
+      [
+        "item",
+        "count"
+      ],
+      [
+        "cedar",
+        "007"
+      ]
+    ],
+    "error": null,
+    "delimiter": ",",
+    "encoding": "utf-8"
+  },
+  {
+    "name": "empty-is-not-null",
+    "raw": "item,note,code\ncedar,,NA\n",
+    "rows": [
+      [
+        "item",
+        "note",
+        "code"
+      ],
+      [
+        "cedar",
+        "",
+        "NA"
+      ]
+    ],
+    "error": null,
+    "delimiter": ",",
+    "encoding": "utf-8"
+  },
+  {
+    "name": "spaces-preserved",
+    "raw": " item ,note\n cedar , soft \n",
+    "rows": [
+      [
+        " item ",
+        "note"
+      ],
+      [
+        " cedar ",
+        " soft "
+      ]
+    ],
+    "error": null,
+    "delimiter": ",",
+    "encoding": "utf-8"
+  },
+  {
+    "name": "semicolon",
+    "raw": "item;note\ncedar;\"small; green\"\n",
+    "rows": [
+      [
+        "item",
+        "note"
+      ],
+      [
+        "cedar",
+        "small; green"
+      ]
+    ],
+    "error": null,
+    "delimiter": ";",
+    "encoding": "utf-8"
+  },
+  {
+    "name": "duplicate-header",
+    "raw": "item,item\ncedar,sprout\n",
+    "rows": null,
+    "error": "duplicate_header",
+    "delimiter": ",",
+    "encoding": "utf-8"
+  },
+  {
+    "name": "short-row",
+    "raw": "item,note\ncedar\n",
+    "rows": null,
+    "error": "row_width:2",
+    "delimiter": ",",
+    "encoding": "utf-8"
+  },
+  {
+    "name": "extra-field",
+    "raw": "item,note\ncedar,soft,green\n",
+    "rows": null,
+    "error": "row_width:2",
+    "delimiter": ",",
+    "encoding": "utf-8"
+  },
+  {
+    "name": "blank-record",
+    "raw": "item,note\n\ncedar,soft\n",
+    "rows": null,
+    "error": "row_width:2",
+    "delimiter": ",",
+    "encoding": "utf-8"
+  },
+  {
+    "name": "unterminated-quote",
+    "raw": "item,note\ncedar,\"soft\n",
+    "rows": null,
+    "error": "csv_syntax",
+    "delimiter": ",",
+    "encoding": "utf-8"
+  },
+  {
+    "name": "empty-file",
+    "raw": "",
+    "rows": null,
+    "error": "empty_file",
+    "delimiter": ",",
+    "encoding": "utf-8"
+  },
+  {
+    "name": "empty-header",
+    "raw": "item,\ncedar,soft\n",
+    "rows": null,
+    "error": "empty_header",
+    "delimiter": ",",
+    "encoding": "utf-8"
+  }
+]
