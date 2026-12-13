@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+<rect width="1080" height="1080" fill="#101827"/>
+<g font-family="Arial, sans-serif" fill="#f5f7fb">
+<text x="65" y="70" font-size="25" fill="#60e4c5" letter-spacing="3">PYTHON • CSV IMPORTS</text>
+<text x="60" y="160" font-size="68" font-weight="bold">CSV parsed.</text>
+<text x="60" y="245" font-size="68" font-weight="bold">Data still lost.</text>
+<text x="65" y="305" font-size="28" fill="#b6c5da">Duplicate headers can hide a value during dictionary mapping.</text>
+<rect x="60" y="350" width="960" height="190" rx="20" fill="#1d2b42"/>
+<text x="95" y="395" font-size="23" fill="#60e4c5">INPUT CSV</text>
+<g font-family="Menlo, monospace" font-size="39"><text x="95" y="452">item,item</text><text x="95" y="508">cedar,sprout</text></g>
+<text x="65" y="595" font-size="28" fill="#b6c5da">Python csv.DictReader returns:</text>
+<rect x="60" y="625" width="960" height="110" rx="20" fill="#2d2432"/>
+<text x="95" y="696" font-family="Menlo, monospace" font-size="39" fill="#ffbf9e">{'item': 'sprout'}</text>
+<text x="65" y="810" font-size="35" font-weight="bold">Where did cedar go?</text>
+<text x="65" y="860" font-size="28" fill="#60e4c5">Validate unique headers before mapping to dictionaries.</text>
+<text x="65" y="903" font-size="27" fill="#b6c5da">Or keep columns as positional rows.</text>
+<line x1="60" y1="940" x2="1020" y2="940" stroke="#3b4c65" stroke-width="2"/>
+<text x="65" y="985" font-size="25">15 free synthetic cases + executable tutorial</text>
+<text x="65" y="1030" font-size="23" fill="#b6c5da">github.com/RIchard-coe/csv-import-contract-lab</text>
+</g></svg>

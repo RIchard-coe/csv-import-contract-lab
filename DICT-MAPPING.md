@@ -74,3 +74,9 @@ describes `restkey` and `restval` for customizing uneven-row handling.
 
 If your importer uses a different policy, share a tiny synthetic example in this
 repository's issues, along with the expected result. Never post customer data.
+
+## Visual summary
+
+![CSV with duplicate item headers maps cedar and sprout to a dictionary containing only sprout. Validate unique headers before dictionary mapping, or preserve positional columns.](media/csv-duplicate-header.png)
+
+[Editable SVG source](media/csv-duplicate-header.svg). Original educational graphic; synthetic example, no customer data.
