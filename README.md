@@ -70,3 +70,7 @@ No third-party datasets or license files were copied. Source context is in
 
 If useful, open an issue describing your importer, expected policy and a **tiny
 synthetic** reproduction. Never upload real customer data or credentials.
+
+### Optional workflow research
+
+Maintaining an importer with difficult header-normalization rules? [Comment on an unbuilt regression-kit concept](CONCEPT.md). This is optional research, not an offer; the current lab remains free.
