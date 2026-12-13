@@ -7,6 +7,8 @@ No customer data, copied third-party datasets, network calls, installs or teleme
 
 ## Run locally
 
+Prefer a download? Get the [verified v0.1.0 ZIP and SHA-256 checksum](https://github.com/RIchard-coe/csv-import-contract-lab/releases/tag/v0.1.0), then extract it before running the commands below.
+
 Requires Python 3.10+ syntax; verified on Python 3.14.6 only.
 From this directory:
 
